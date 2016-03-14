@@ -32,7 +32,7 @@ You might have to edit `Makefile.config` depending on your python installation o
   * `pycrypto`, which is included in Anaconda I think
 
 ### Testing with an example
-A sample model training setup is under `caffe-janelia/examples/fibsem_segmentation/`. 
+A sample model training setup is located at `caffe-janelia/examples/fibsem_segmentation/`. 
 To start training the model, do:
 ```
 cd caffe-janelia/examples/fibsem_segmentation/
