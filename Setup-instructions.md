@@ -8,9 +8,11 @@
 ##### clone the repo and its submodules
 ```
 git clone https://github.com/TuragaLab/caffe-janelia.git
+cd caffe-janelia/
 git submodule init
 git submodule update  # clones the submodules 'caffe' and 'PyGreentea'
 ```
+Note that caffe will be in the folder `caffe_gt`
 ##### Install caffe
 ```
 cd caffe-janelia/caffe_gt
