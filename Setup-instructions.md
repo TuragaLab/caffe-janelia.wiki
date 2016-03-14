@@ -30,3 +30,12 @@ You might have to edit `Makefile.config` depending on your python installation o
 * for PyGreentea
   * `seaborn`
   * `pycrypto`, which is included in Anaconda I think
+
+### Testing with an example
+An sample model training setup is under `caffe-janelia/examples/fibsem_segmentation/`. 
+To start training the model, do:
+```
+cd caffe-janelia/examples/fibsem_segmentation/
+python mknet.py
+python train.py
+```
