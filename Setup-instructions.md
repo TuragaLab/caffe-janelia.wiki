@@ -28,6 +28,7 @@ You might have to edit `Makefile.config` depending on your python installation o
   `cat caffe-janelia/caffe_gt/python/requirements.txt | xargs -n1 sudo pip install`
 
 * for PyGreentea
+  * `pypng`
   * `seaborn`
   * `pycrypto`, which is included in Anaconda I think
 
