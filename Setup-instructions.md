@@ -16,7 +16,7 @@ Note that caffe will be in the folder `caffe_gt`
 ##### Install caffe
 ```
 cd caffe-janelia/caffe_gt
-cp Makefile.config.turagalab Makefile.config
+cp Makefile.config.turagalab Makefile.config  # you might have to edit this depending on your python installation
 make pycaffe -j`nproc`
 ```
 ##### install python dependencies
