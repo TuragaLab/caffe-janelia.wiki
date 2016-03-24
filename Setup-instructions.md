@@ -1,5 +1,6 @@
 ### requirements
-* an NVIDIA GPU with CUDA 7.5 and cuCNN v4
+* an NVIDIA GPU with CUDA 7.5 and cuDNN v4
+* alternatively, an AMD GPU or Intel CPU with OpenCL support
 * dependencies for caffe as listed at
   * [caffe's website](http://caffe.berkeleyvision.org/installation.html) 
   * or in [the official caffe dockerfile](https://github.com/BVLC/caffe/blob/master/docker/standalone/gpu/Dockerfile).
